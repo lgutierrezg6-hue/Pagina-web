@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAANA - Dashboard</title>
+    <!-- Vinculamos el archivo de estilos CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Usaremos Font Awesome para iconos simples (opcional) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        
+        <!-- Barra Lateral (Sidebar) -->
+        <nav class="sidebar">
+            <div class="user-profile">
+                <!-- Imagen de perfil temporal -->
+                <div class="profile-imgbox"></div>
+                <h3>Juliana Silva</h3>
+                <p>@reallygreatsite</p>
+            </div>
+
+            <ul class="nav-menu">
+                <li class="active"><a href="#"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#"><i class="fas fa-fire"></i> Trending Now</a></li>
+                <li><a href="#"><i class="fas fa-mobile-alt"></i> Tecnologia</a></li>
+                <li><a href="#"><i class="fas fa-shopping-cart"></i> Carrito</a></li>
+                <li><a href="#"><i class="fas fa-gem"></i> Accesorios</a></li>
+                <li class="settings-link"><a href="#"><i class="fas fa-cog"></i> Setting</a></li>
+            </ul>
+
+            <div class="logout-section">
+                <a href="#"><i class="fas fa-sign-out-alt"></i> Log Out</a>
+            </div>
+        </nav>
+
+        <!-- Área Principal de Contenido (Main Content) -->
+        <main class="main-content">
+            <header>
+                <!-- Un título de sección simple basado en el diseño -->
+                <h1>Trending Now</h1>
+            </header>
+
+            <!-- Cuadrícula de productos de ejemplo -->
+            <section class="product-grid">
+                <!-- Producto 1 -->
+                <div class="product-card">
+                    <div class="product-image-placeholder" style="background-color: #d1c4e9;"></div>
+                    <div class="product-info">
+                        <h3>RELOJ AURA-FIT</h3>
+                        <p class="price">$ 180.000</p>
+                        <button class="add-btn">+</button>
+                    </div>
+                </div>
+
+                <!-- Producto 2 -->
+                <div class="product-card">
+                    <div class="product-image-placeholder" style="background-color: #b39ddb;"></div>
+                    <div class="product-info">
+                        <h3>CASE 360º</h3>
+                        <p class="price">$ 25.000</p>
+                        <button class="add-btn">+</button>
+                    </div>
+                </div>
+
+                 <!-- Producto 3 -->
+                 <div class="product-card">
+                    <div class="product-image-placeholder" style="background-color: #9575cd;"></div>
+                    <div class="product-info">
+                        <h3>AIRPODS</h3>
+                        <p class="price">$ 75.000</p>
+                        <button class="add-btn">+</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>
